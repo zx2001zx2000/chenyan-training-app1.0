@@ -505,60 +505,54 @@ export default function App() {
           })}
 
           <h2 className="section-title">三、問答題 (建議滿分10分/題)</h2>
-          {paper.short.map((q, i) => {
-            const isReadonly = stage !== "exam";
-            return (
-              <div key={q.id} className="question-block">
-                <div className="question-text">{i + 1}. {q.q}</div>
-                {stage === "exam" ? (
-                  <textarea className="textarea-field" placeholder="請輸入您的論述..." value={answers[q.id] || ""} onChange={(e) => handleAnswerChange(q.id, e.target.value)} />
-                ) : (
-                  <>
-                    <div style={{ padding: '15px', background: '#1a1a1a', borderRadius: '4px', color: '#ccc', whiteSpace: 'pre-wrap' }}><b>員工回答：</b><br/>{answers[q.id] || "(未作答)"}</div>
-                    <div className="bg-gold"><b>💡 官方解答參考：</b><br/>{q.refAns}</div>
-                    
-                    {stage === "grading" && (
-                      <div className="grading-box no-print">
-                        <span style={{color: '#d4af37', fontWeight: 'bold'}}>主管請給分 ➔</span>
-                        <div style={{display: 'flex', alignItems: 'center', gap: '10px'}}>
-                          <input type="number" min="0" max="100" className="grading-input" placeholder="0" value={managerScores[q.id] || ""} onChange={(e) => handleManagerScoreChange(q.id, e.target.value)} /> 分
-                        </div>
+          {paper.short.map((q, i) => (
+            <div key={q.id} className="question-block">
+              <div className="question-text">{i + 1}. {q.q}</div>
+              {stage === "exam" ? (
+                <textarea className="textarea-field" placeholder="請輸入您的論述..." value={answers[q.id] || ""} onChange={(e) => handleAnswerChange(q.id, e.target.value)} />
+              ) : (
+                <>
+                  <div style={{ padding: '15px', background: '#1a1a1a', borderRadius: '4px', color: '#ccc', whiteSpace: 'pre-wrap' }}><b>員工回答：</b><br/>{answers[q.id] || "(未作答)"}</div>
+                  <div className="bg-gold"><b>💡 官方解答參考：</b><br/>{q.refAns}</div>
+                  
+                  {stage === "grading" && (
+                    <div className="grading-box no-print">
+                      <span style={{color: '#d4af37', fontWeight: 'bold'}}>主管請給分 ➔</span>
+                      <div style={{display: 'flex', alignItems: 'center', gap: '10px'}}>
+                        <input type="number" min="0" max="100" className="grading-input" placeholder="0" value={managerScores[q.id] || ""} onChange={(e) => handleManagerScoreChange(q.id, e.target.value)} /> 分
                       </div>
-                    )}
-                    {isResult && <div className="grading-box"><span style={{color: '#888'}}>本題主管核定得分：</span><span style={{color: '#d4af37', fontSize: '1.2rem', fontWeight: 'bold'}}>{managerScores[q.id] || 0} 分</span></div>}
-                  </>
-                )}
-              </div>
-            );
-          })}
+                    </div>
+                  )}
+                  {isResult && <div className="grading-box"><span style={{color: '#888'}}>本題主管核定得分：</span><span style={{color: '#d4af37', fontSize: '1.2rem', fontWeight: 'bold'}}>{managerScores[q.id] || 0} 分</span></div>}
+                </>
+              )}
+            </div>
+          ))}
 
           <h2 className="section-title">四、申論情境題 (建議滿分20分/題)</h2>
-          {paper.essay.map((q, i) => {
-            const isReadonly = stage !== "exam";
-            return (
-              <div key={q.id} className="question-block">
-                <div className="question-text">{i + 1}. {q.q}</div>
-                {stage === "exam" ? (
-                  <textarea className="textarea-field" style={{ height: '150px' }} placeholder="請完整寫出應對策略..." value={answers[q.id] || ""} onChange={(e) => handleAnswerChange(q.id, e.target.value)} />
-                ) : (
-                  <>
-                    <div style={{ padding: '15px', background: '#1a1a1a', borderRadius: '4px', color: '#ccc', whiteSpace: 'pre-wrap' }}><b>員工回答：</b><br/>{answers[q.id] || "(未作答)"}</div>
-                    <div className="bg-gold"><b>💡 官方解答參考：</b><br/>{q.refAns}</div>
-                    
-                    {stage === "grading" && (
-                      <div className="grading-box no-print">
-                        <span style={{color: '#d4af37', fontWeight: 'bold'}}>主管請給分 ➔</span>
-                        <div style={{display: 'flex', alignItems: 'center', gap: '10px'}}>
-                          <input type="number" min="0" max="100" className="grading-input" placeholder="0" value={managerScores[q.id] || ""} onChange={(e) => handleManagerScoreChange(q.id, e.target.value)} /> 分
-                        </div>
+          {paper.essay.map((q, i) => (
+            <div key={q.id} className="question-block">
+              <div className="question-text">{i + 1}. {q.q}</div>
+              {stage === "exam" ? (
+                <textarea className="textarea-field" style={{ height: '150px' }} placeholder="請完整寫出應對策略..." value={answers[q.id] || ""} onChange={(e) => handleAnswerChange(q.id, e.target.value)} />
+              ) : (
+                <>
+                  <div style={{ padding: '15px', background: '#1a1a1a', borderRadius: '4px', color: '#ccc', whiteSpace: 'pre-wrap' }}><b>員工回答：</b><br/>{answers[q.id] || "(未作答)"}</div>
+                  <div className="bg-gold"><b>💡 官方解答參考：</b><br/>{q.refAns}</div>
+                  
+                  {stage === "grading" && (
+                    <div className="grading-box no-print">
+                      <span style={{color: '#d4af37', fontWeight: 'bold'}}>主管請給分 ➔</span>
+                      <div style={{display: 'flex', alignItems: 'center', gap: '10px'}}>
+                        <input type="number" min="0" max="100" className="grading-input" placeholder="0" value={managerScores[q.id] || ""} onChange={(e) => handleManagerScoreChange(q.id, e.target.value)} /> 分
                       </div>
-                    )}
-                    {isResult && <div className="grading-box"><span style={{color: '#888'}}>本題主管核定得分：</span><span style={{color: '#d4af37', fontSize: '1.2rem', fontWeight: 'bold'}}>{managerScores[q.id] || 0} 分</span></div>}
-                  </>
-                )}
-              </div>
-            );
-          })}
+                    </div>
+                  )}
+                  {isResult && <div className="grading-box"><span style={{color: '#888'}}>本題主管核定得分：</span><span style={{color: '#d4af37', fontSize: '1.2rem', fontWeight: 'bold'}}>{managerScores[q.id] || 0} 分</span></div>}
+                </>
+              )}
+            </div>
+          ))}
 
           <div className="no-print" style={{ marginTop: '40px', display: 'flex', gap: '20px' }}>
             {stage === "exam" && <button className="btn" onClick={handleSubmitExam}>✓ 檢查完畢，確認交卷</button>}
