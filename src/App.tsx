@@ -12,7 +12,8 @@ const QUESTION_BANK = {
     { id: "m3", target: ["photo", "sooth"], q: "2026年小詩琦的具體業績目標，平均客單價需達到多少以利成為會員？", options: ["1.2萬元", "1.6萬元", "1.8萬元", "2.2萬元"], ans: 2 },
     { id: "m4", target: ["photo", "sooth"], q: "為了達成業績目標，攝影師的「一挑張數」目標設定應達到幾張？", options: ["20張", "30張", "40-45張", "60張"], ans: 2 },
     { id: "m5", target: ["photo", "sooth"], q: "新生兒SOP 3.0 的標準拍攝流程為「3裹巾、2服裝、1互動、1合照」，視覺變化目標需達幾種？", options: ["6種", "8種", "11種", "14種"], ans: 2 },
-    { id: "m6", target: ["photo", "sooth"], q: "承上題，毛片縮圖觀看時，底層/中層至少需出現幾個不同色彩？", options: ["3個", "4個", "6個", "8個"], ans: 2 },
+    // 🔥 修復：獨立題幹
+    { id: "m6", target: ["photo", "sooth"], q: "依據新生兒SOP 3.0 標準拍攝流程，毛片縮圖觀看時，底層/中層至少需出現幾個不同色彩？", options: ["3個", "4個", "6個", "8個"], ans: 2 },
     { id: "m7", target: ["photo", "sooth"], q: "一個標準的新生兒拍攝案件，服務流程時間軸通常嚴格控管在多久內完成？", options: ["30分鐘", "50-60分鐘", "90分鐘", "120分鐘"], ans: 1 },
     { id: "m8", target: ["photo", "sooth"], q: "「一挑張數」的定義為何？", options: ["客戶最後買單的張數", "客戶尚未決定消費前，看到照片願意留下的張數", "攝影師按快門的總數", "攝影師濾圖後的張數"], ans: 1 },
     { id: "m9", target: ["photo", "sooth"], q: "客戶挑片時，依平均數據統計，結案張數通常大約是「一挑張數」的多少比例？", options: ["10%", "30%", "50%", "80%"], ans: 2 },
@@ -23,7 +24,8 @@ const QUESTION_BANK = {
     { id: "m13", target: ["photo"], q: "若要拍攝半身角度，建議使用哪一個焦段？", options: ["24mm", "35mm", "50mm", "70mm"], ans: 2 },
     { id: "m14", target: ["photo"], q: "現場僅使用雙LED燈且「完全阻擋環境光」。相機的快門速度安全底限應設定為多少以防頻閃與手震？", options: ["1/30s", "1/60s", "1/125s", "1/500s"], ans: 2 },
     { id: "m15", target: ["photo"], q: "依據SOP，相機起始參數為 快門1/160、光圈f/3.5、ISO 1000。若亮度不足，第一優先調整的參數是？", options: ["開大光圈", "放慢快門", "提高ISO", "增加燈具出力"], ans: 2 },
-    { id: "m16", target: ["photo"], q: "承上題，若 ISO 已達上限 (1600)，第二優先調整的步驟是？", options: ["放慢快門", "調整燈光出力", "開大光圈至f/2.8", "打開環境光"], ans: 1 },
+    // 🔥 修復：獨立題幹
+    { id: "m16", target: ["photo"], q: "若拍攝現場亮度不足，且 ISO 已達建議上限 (1600)，依據SOP，下一優先調整的步驟是？", options: ["放慢快門", "調整燈光出力", "開大光圈至f/2.8", "打開環境光"], ans: 1 },
     { id: "m17", target: ["photo"], q: "小詩琦規定相機的「相片風格」需自定義為哪一個數值？", options: ["標準", "人像", "SCK-06", "中性"], ans: 2 },
     { id: "m18", target: ["photo"], q: "為了保留畫面亮部細節，機身設定必須開啟哪項功能？", options: ["高ISO消除雜訊", "高光色調優先 (D+)", "自動亮度優化", "鏡頭變形校正"], ans: 1 },
     { id: "m19", target: ["photo"], q: "測光模式應統一設定為何種模式？", options: ["點測光", "中央重點測光", "權衡式測光", "局部測光"], ans: 2 },
@@ -55,7 +57,8 @@ const QUESTION_BANK = {
     { id: "m44", target: ["sooth"], q: "拍攝無肛症寶寶時，若需拍攝側躺姿，應如何操作？", options: ["強迫躺患側", "只能躺非患側", "拆掉排泄袋", "壓住袋子"], ans: 1 },
     { id: "m45", target: ["sooth"], q: "遇到「鎖骨骨折」寶寶，換穿衣服的口訣為何？", options: ["先脫患側、後穿患側", "先穿患側、後脫患側", "隨意穿脫", "不穿衣服"], ans: 1 },
     { id: "m46", target: ["sooth"], q: "「唇顎裂」寶寶拍攝中，嚴禁使用哪種動物道具？", options: ["熊", "貓", "兔子", "狗"], ans: 2 },
-    { id: "m47", target: ["sooth"], q: "唇顎裂寶寶對於奶嘴的給予原則是？", options: ["強迫塞入", "中重度易嗆咳，不建議使用且不可長時間吸吮", "膠帶固定", "換大號奶嘴"], ans: 1 },
+    // 🔥 修復：獨立題幹
+    { id: "m47", target: ["sooth"], q: "拍攝「唇顎裂」寶寶若需安撫，對於奶嘴的給予原則是？", options: ["強迫塞入直到睡著", "中重度顎裂因吸吮困難易嗆咳，多數不建議使用，且不可長時間吸吮", "用膠帶固定奶嘴", "換大號奶嘴"], ans: 1 },
     { id: "m48", target: ["photo", "sooth"], q: "寶寶口腔內有白色念珠菌感染「鵝口瘡」。團隊應注意什麼？", options: ["絕症拒拍", "具傳染風險，使用過道具需隔離獨立消毒", "濕紙巾擦掉", "不理會"], ans: 1 },
     { id: "m49", target: ["sooth"], q: "寶寶出現「溢奶」時，安撫師第一動作應為？", options: ["拍照", "側身拍拍避免嗆入氣管，並清潔", "大力搖晃", "叫救護車"], ans: 1 },
     { id: "m50", target: ["sooth"], q: "寶寶有「髖關節脫臼」狀況，絕對禁止什麼動作？", options: ["拍照", "嚴禁拉扯腿部、不可側躺壓迫患側", "戴帽", "白噪音"], ans: 1 },
@@ -505,54 +508,60 @@ export default function App() {
           })}
 
           <h2 className="section-title">三、問答題 (建議滿分10分/題)</h2>
-          {paper.short.map((q, i) => (
-            <div key={q.id} className="question-block">
-              <div className="question-text">{i + 1}. {q.q}</div>
-              {stage === "exam" ? (
-                <textarea className="textarea-field" placeholder="請輸入您的論述..." value={answers[q.id] || ""} onChange={(e) => handleAnswerChange(q.id, e.target.value)} />
-              ) : (
-                <>
-                  <div style={{ padding: '15px', background: '#1a1a1a', borderRadius: '4px', color: '#ccc', whiteSpace: 'pre-wrap' }}><b>員工回答：</b><br/>{answers[q.id] || "(未作答)"}</div>
-                  <div className="bg-gold"><b>💡 官方解答參考：</b><br/>{q.refAns}</div>
-                  
-                  {stage === "grading" && (
-                    <div className="grading-box no-print">
-                      <span style={{color: '#d4af37', fontWeight: 'bold'}}>主管請給分 ➔</span>
-                      <div style={{display: 'flex', alignItems: 'center', gap: '10px'}}>
-                        <input type="number" min="0" max="100" className="grading-input" placeholder="0" value={managerScores[q.id] || ""} onChange={(e) => handleManagerScoreChange(q.id, e.target.value)} /> 分
+          {paper.short.map((q, i) => {
+            const isReadonly = stage !== "exam";
+            return (
+              <div key={q.id} className="question-block">
+                <div className="question-text">{i + 1}. {q.q}</div>
+                {stage === "exam" ? (
+                  <textarea className="textarea-field" placeholder="請輸入您的論述..." value={answers[q.id] || ""} onChange={(e) => handleAnswerChange(q.id, e.target.value)} />
+                ) : (
+                  <>
+                    <div style={{ padding: '15px', background: '#1a1a1a', borderRadius: '4px', color: '#ccc', whiteSpace: 'pre-wrap' }}><b>員工回答：</b><br/>{answers[q.id] || "(未作答)"}</div>
+                    <div className="bg-gold"><b>💡 官方解答參考：</b><br/>{q.refAns}</div>
+                    
+                    {stage === "grading" && (
+                      <div className="grading-box no-print">
+                        <span style={{color: '#d4af37', fontWeight: 'bold'}}>主管請給分 ➔</span>
+                        <div style={{display: 'flex', alignItems: 'center', gap: '10px'}}>
+                          <input type="number" min="0" max="100" className="grading-input" placeholder="0" value={managerScores[q.id] || ""} onChange={(e) => handleManagerScoreChange(q.id, e.target.value)} /> 分
+                        </div>
                       </div>
-                    </div>
-                  )}
-                  {isResult && <div className="grading-box"><span style={{color: '#888'}}>本題主管核定得分：</span><span style={{color: '#d4af37', fontSize: '1.2rem', fontWeight: 'bold'}}>{managerScores[q.id] || 0} 分</span></div>}
-                </>
-              )}
-            </div>
-          ))}
+                    )}
+                    {isResult && <div className="grading-box"><span style={{color: '#888'}}>本題主管核定得分：</span><span style={{color: '#d4af37', fontSize: '1.2rem', fontWeight: 'bold'}}>{managerScores[q.id] || 0} 分</span></div>}
+                  </>
+                )}
+              </div>
+            );
+          })}
 
           <h2 className="section-title">四、申論情境題 (建議滿分20分/題)</h2>
-          {paper.essay.map((q, i) => (
-            <div key={q.id} className="question-block">
-              <div className="question-text">{i + 1}. {q.q}</div>
-              {stage === "exam" ? (
-                <textarea className="textarea-field" style={{ height: '150px' }} placeholder="請完整寫出應對策略..." value={answers[q.id] || ""} onChange={(e) => handleAnswerChange(q.id, e.target.value)} />
-              ) : (
-                <>
-                  <div style={{ padding: '15px', background: '#1a1a1a', borderRadius: '4px', color: '#ccc', whiteSpace: 'pre-wrap' }}><b>員工回答：</b><br/>{answers[q.id] || "(未作答)"}</div>
-                  <div className="bg-gold"><b>💡 官方解答參考：</b><br/>{q.refAns}</div>
-                  
-                  {stage === "grading" && (
-                    <div className="grading-box no-print">
-                      <span style={{color: '#d4af37', fontWeight: 'bold'}}>主管請給分 ➔</span>
-                      <div style={{display: 'flex', alignItems: 'center', gap: '10px'}}>
-                        <input type="number" min="0" max="100" className="grading-input" placeholder="0" value={managerScores[q.id] || ""} onChange={(e) => handleManagerScoreChange(q.id, e.target.value)} /> 分
+          {paper.essay.map((q, i) => {
+            const isReadonly = stage !== "exam";
+            return (
+              <div key={q.id} className="question-block">
+                <div className="question-text">{i + 1}. {q.q}</div>
+                {stage === "exam" ? (
+                  <textarea className="textarea-field" style={{ height: '150px' }} placeholder="請完整寫出應對策略..." value={answers[q.id] || ""} onChange={(e) => handleAnswerChange(q.id, e.target.value)} />
+                ) : (
+                  <>
+                    <div style={{ padding: '15px', background: '#1a1a1a', borderRadius: '4px', color: '#ccc', whiteSpace: 'pre-wrap' }}><b>員工回答：</b><br/>{answers[q.id] || "(未作答)"}</div>
+                    <div className="bg-gold"><b>💡 官方解答參考：</b><br/>{q.refAns}</div>
+                    
+                    {stage === "grading" && (
+                      <div className="grading-box no-print">
+                        <span style={{color: '#d4af37', fontWeight: 'bold'}}>主管請給分 ➔</span>
+                        <div style={{display: 'flex', alignItems: 'center', gap: '10px'}}>
+                          <input type="number" min="0" max="100" className="grading-input" placeholder="0" value={managerScores[q.id] || ""} onChange={(e) => handleManagerScoreChange(q.id, e.target.value)} /> 分
+                        </div>
                       </div>
-                    </div>
-                  )}
-                  {isResult && <div className="grading-box"><span style={{color: '#888'}}>本題主管核定得分：</span><span style={{color: '#d4af37', fontSize: '1.2rem', fontWeight: 'bold'}}>{managerScores[q.id] || 0} 分</span></div>}
-                </>
-              )}
-            </div>
-          ))}
+                    )}
+                    {isResult && <div className="grading-box"><span style={{color: '#888'}}>本題主管核定得分：</span><span style={{color: '#d4af37', fontSize: '1.2rem', fontWeight: 'bold'}}>{managerScores[q.id] || 0} 分</span></div>}
+                  </>
+                )}
+              </div>
+            );
+          })}
 
           <div className="no-print" style={{ marginTop: '40px', display: 'flex', gap: '20px' }}>
             {stage === "exam" && <button className="btn" onClick={handleSubmitExam}>✓ 檢查完畢，確認交卷</button>}
